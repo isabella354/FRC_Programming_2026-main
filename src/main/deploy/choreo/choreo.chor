@@ -1,0 +1,219 @@
+{
+ "name":"choreo",
+ "version":2,
+ "type":"Swerve",
+ "variables":{
+  "expressions":{
+   "BumpSpeed":{
+    "dimension":"LinVel",
+    "var":{
+     "exp":"2 m / s",
+     "val":2.0
+    }
+   },
+   "IntakeSpeed":{
+    "dimension":"LinVel",
+    "var":{
+     "exp":"1 m / s",
+     "val":1.0
+    }
+   },
+   "ShootSpeed":{
+    "dimension":"LinVel",
+    "var":{
+     "exp":"2 m / s",
+     "val":2.0
+    }
+   }
+  },
+  "poses":{
+   "bottomBumpEntry":{
+    "x":{
+     "exp":"3.631880521774292 m",
+     "val":3.631880521774292
+    },
+    "y":{
+     "exp":"2.5143802165985107 m",
+     "val":2.5143802165985107
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   },
+   "bottomBumpExit":{
+    "x":{
+     "exp":"5.327510356903076 m",
+     "val":5.327510356903076
+    },
+    "y":{
+     "exp":"2.4948902130126953 m",
+     "val":2.4948902130126953
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   },
+   "bottomStart":{
+    "x":{
+     "exp":"3.649766683578491 m",
+     "val":3.649766683578491
+    },
+    "y":{
+     "exp":"2.4246015548706055 m",
+     "val":2.4246015548706055
+    },
+    "heading":{
+     "exp":"-90 deg",
+     "val":-1.5707963267948966
+    }
+   },
+   "feed":{
+    "x":{
+     "exp":"7.5116095542907715 m",
+     "val":7.5116095542907715
+    },
+    "y":{
+     "exp":"2.383899688720703 m",
+     "val":2.383899688720703
+    },
+    "heading":{
+     "exp":"0 rad",
+     "val":0.0
+    }
+   },
+   "midStart":{
+    "x":{
+     "exp":"3.502774715423584 m",
+     "val":3.502774715423584
+    },
+    "y":{
+     "exp":"3.9625084400177 m",
+     "val":3.9625084400177
+    },
+    "heading":{
+     "exp":"-1.559946983113957 rad",
+     "val":-1.559946983113957
+    }
+   },
+   "outpostEnd":{
+    "x":{
+     "exp":"0.6605635285377502 m",
+     "val":0.6605635285377502
+    },
+    "y":{
+     "exp":"0.7018707990646362 m",
+     "val":0.7018707990646362
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   },
+   "topBumpEntry":{
+    "x":{
+     "exp":"3.9546008110046387 m",
+     "val":3.9546008110046382
+    },
+    "y":{
+     "exp":"5.434614658355713 m",
+     "val":5.434614658355713
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   },
+   "topBumpExit":{
+    "x":{
+     "exp":"5.233636856079102 m",
+     "val":5.233636856079102
+    },
+    "y":{
+     "exp":"5.457252502441406 m",
+     "val":5.457252502441406
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   }
+  }
+ },
+ "config":{
+  "frontLeft":{
+   "x":{
+    "exp":"10.891 in",
+    "val":0.27663139999999997
+   },
+   "y":{
+    "exp":"10.891 in",
+    "val":0.27663139999999997
+   }
+  },
+  "backLeft":{
+   "x":{
+    "exp":"-10.891 in",
+    "val":-0.27663139999999997
+   },
+   "y":{
+    "exp":"10.891 in",
+    "val":0.27663139999999997
+   }
+  },
+  "mass":{
+   "exp":"150 lbs",
+   "val":68.0388555
+  },
+  "inertia":{
+   "exp":"6 kg m ^ 2",
+   "val":6.0
+  },
+  "gearing":{
+   "exp":"6.03",
+   "val":6.03
+  },
+  "radius":{
+   "exp":"2 in",
+   "val":0.0508
+  },
+  "vmax":{
+   "exp":"5000 RPM",
+   "val":523.5987755982989
+  },
+  "tmax":{
+   "exp":"0.8 N * m",
+   "val":0.8
+  },
+  "cof":{
+   "exp":"0.9",
+   "val":0.9
+  },
+  "bumper":{
+   "front":{
+    "exp":"16 in",
+    "val":0.4064
+   },
+   "side":{
+    "exp":"16 in",
+    "val":0.4064
+   },
+   "back":{
+    "exp":"16 in",
+    "val":0.4064
+   }
+  },
+  "differentialTrackWidth":{
+   "exp":"22 in",
+   "val":0.5588
+  }
+ },
+ "generationFeatures":[],
+ "codegen":{
+  "root":"Users/ryanabraham/Downloads/FRC_Programming_2026/src/main/deploy/Choreo",
+  "genVars":false,
+  "genTrajData":true,
+  "useChoreoLib":true
+ }
+}
